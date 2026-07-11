@@ -1,11 +1,11 @@
 # sdcc-mcs51-template
 
-> STC89C52 (MCS-51) firmware development template with **xmake + SDCC** toolchain
+> STC89C52 (MCS-51) firmware development template with **xmake + SDCC** toolchain. Learning and developing MCS-51 just in VSCode.
 
 [![xmake](https://img.shields.io/badge/build-xmake-0099FF)](https://xmake.io)
 [![SDCC](https://img.shields.io/badge/compiler-SDCC-FF6600)](http://sdcc.sourceforge.net/)
 [![Language](https://img.shields.io/badge/language-C23-blue)](https://en.wikipedia.org/wiki/C23_(C_standard_revision))
-[![Target](https://img.shields.io/badge/target-MCS--51-8A2BE2)](https://en.wikipedia.org/wiki/Intel_MCS-51)
+[![Target](https://img.shields.io/badge/target-MCS--51-8A2BE2)](https://en.cppreference.com/c/23)
 [![License](https://img.shields.io/badge/license-MIT-green)](LICENSE)
 
 ---
@@ -16,13 +16,15 @@ Bare-metal firmware template for 8051-family MCUs (STC89C52).
 Stripped `main.c` — wire up components and build.
 
 - **Build**: [xmake](https://xmake.io) — modern, fast, cross-platform
-- **Compiler**: [SDCC](http://sdcc.sourceforge.net/) (Small Device C Compiler) `--std-c23`
+- **Compiler**: [SDCC](http://sdcc.sourceforge.net/) (Small Device C Compiler)
 - **Arch**: `mcs51`, output `.hex` / `.ihx` / `.bin`
 - **Extra**: [Protothreads](https://dunkels.com/adam/pt/) included — cooperative threading in 2 bytes RAM
 
 ---
 
 ## Quick Start
+
+Use command below to manage your project building artificts.
 
 ```bash
 # Build firmware.hex
@@ -34,6 +36,10 @@ xmake clean
 # Remove all build output
 xmake f -c
 ```
+
+You should remove unused components manually due to SDCC has no ability to remove unused code.Otherwise, your hex file will be too large to be flashed to the MCU.
+
+The timing is suitable for small module, optimization for code size and prechin demo board(12T).
 
 ---
 
@@ -106,6 +112,8 @@ xmake f -c
 
 Defaults (`#define` before include to override):
 
+This pin map is designed for prechin 51 demo board. Change the pin define if you are using different demo board.
+
 | Component | Pin | Alt |
 |-----------|-----|-----|
 | LCD1602 RS | P2.6 | |
@@ -143,12 +151,10 @@ Toggle `--opt-code-speed`, memory model (`--model-large`), or linker layout with
 
 ## Protothreads
 
-The template includes [Protothreads](http://www.sics.se/~adam/pt/) — stackless cooperative threads using just **2 bytes** of RAM per thread.
+The template includes [Protothreads](https://dunkels.com/adam/pt/) — stackless cooperative threads using just **2 bytes** of RAM per thread.
 
 ```c
 #include "lib/pt/pt.h"
-
-static struct pt pt;
 
 PT_THREAD(task(struct pt *pt))
 {
