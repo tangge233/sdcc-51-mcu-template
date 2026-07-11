@@ -1,0 +1,16 @@
+{
+    "configurations": [
+        {
+            "name": "SDCC",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "C:/Program Files/SDCC/include"
+            ],
+            "compilerPath": "C:/Program Files/SDCC/bin/sdcc.exe",
+            "cStandard": "c23",
+            "cppStandard": "${default}",
+            "intelliSenseMode": "${default}"
+        }
+    ],
+    "version": 4
+}

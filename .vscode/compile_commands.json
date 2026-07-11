@@ -1,0 +1,76 @@
+[
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\74hc595.c.rel", "src\\components\\74hc595.c"],
+  "file": "src\\components\\74hc595.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\at24c02.c.rel", "src\\components\\at24c02.c"],
+  "file": "src\\components\\at24c02.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\button_status.c.rel", "src\\components\\button_status.c"],
+  "file": "src\\components\\button_status.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\ds1302.c.rel", "src\\components\\ds1302.c"],
+  "file": "src\\components\\ds1302.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\ds18b20.c.rel", "src\\components\\ds18b20.c"],
+  "file": "src\\components\\ds18b20.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\i2c.c.rel", "src\\components\\i2c.c"],
+  "file": "src\\components\\i2c.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\ir.c.rel", "src\\components\\ir.c"],
+  "file": "src\\components\\ir.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\lcd1602.c.rel", "src\\components\\lcd1602.c"],
+  "file": "src\\components\\lcd1602.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\onewire.c.rel", "src\\components\\onewire.c"],
+  "file": "src\\components\\onewire.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\uart.c.rel", "src\\components\\uart.c"],
+  "file": "src\\components\\uart.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\components\\xpt2046.c.rel", "src\\components\\xpt2046.c"],
+  "file": "src\\components\\xpt2046.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\main.c.rel", "src\\main.c"],
+  "file": "src\\main.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\utils\\convert.c.rel", "src\\utils\\convert.c"],
+  "file": "src\\utils\\convert.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\utils\\delay.c.rel", "src\\utils\\delay.c"],
+  "file": "src\\utils\\delay.c"
+},
+{
+  "directory": "d:\\Project\\89c52\\template",
+  "arguments": ["C:\\Program Files\\SDCC\\bin\\sdcc.exe", "-c", "-mmcs51", "-Iinclude", "--std-c23", "--opt-code-size", "-o", "build\\.objs\\firmware\\windows\\mcs51\\release\\src\\utils\\ring_buf.c.rel", "src\\utils\\ring_buf.c"],
+  "file": "src\\utils\\ring_buf.c"
+}]
