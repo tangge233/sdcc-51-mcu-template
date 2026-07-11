@@ -18,7 +18,7 @@ Stripped `main.c` — wire up components and build.
 - **Build**: [xmake](https://xmake.io) — modern, fast, cross-platform
 - **Compiler**: [SDCC](http://sdcc.sourceforge.net/) (Small Device C Compiler) `--std-c23`
 - **Arch**: `mcs51`, output `.hex` / `.ihx` / `.bin`
-- **Extra**: [Protothreads](http://www.sics.se/~adam/pt/) included — cooperative threading in 2 bytes RAM
+- **Extra**: [Protothreads](https://dunkels.com/adam/pt/) included — cooperative threading in 2 bytes RAM
 
 ---
 
